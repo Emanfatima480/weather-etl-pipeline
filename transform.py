@@ -1,5 +1,6 @@
 from datetime import datetime
-
+# receives raw data which s raw messy json data from the API and transforms 
+# it into a clean format that we can easily work with and store in our database.
 def transform_weather(raw_data):
     print("Transforming Data....")
     transformed = {
